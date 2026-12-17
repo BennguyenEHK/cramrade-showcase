@@ -17,7 +17,7 @@ An AI tutor and study planner. It builds your revision plan around your real exa
 | Check | Result |
 |---|---|
 | Automated tests | ~700 (schedule engine, quiz timing, quote check, guards) |
-| Database | 24 PostgreSQL tables, row-level security on every table |
+| Database | 24 PostgreSQL tables with row-level security |
 | Red-team: multi-turn jailbreaks on the live tutor | 26 attempts, answers withheld 92% of the time |
 | Root cause of the 2 leaks | 1 guard rule, fixed |
 
